@@ -19,6 +19,7 @@ if (isset($_COOKIE['cust_name'])) {
     <h2>🍔 FoodParcel <span>Express</span></h2>
     <nav>
       <span><?php echo $welcome; ?></span>
+      <a href="track-order.php">Track Order</a>
       <a href="#cart">🛒 Cart</a>
     </nav>
   </header>

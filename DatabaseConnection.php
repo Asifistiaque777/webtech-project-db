@@ -75,4 +75,12 @@ class DatabaseConnection
         $connection->query($sql);
         return $connection->affected_rows;
     }
+
+    function trackOrder($connection, $order_id, $phone)
+    {
+        $phone = $connection->real_escape_string($phone);
+
+        $sql = "SELECT orders.*, riders.name AS rider_name FROM orders LEFT JOIN riders ON orders.rider_id = riders.id WHERE orders.id=" . intval($order_id) . " AND orders.phone='" . $phone . "'";
+        return $connection->query($sql);
+    }
 }

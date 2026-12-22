@@ -70,3 +70,11 @@ function imgError(img) {
   img.onerror = null;
   img.src = NO_IMAGE;
 }
+
+function safe(text) {
+  return String(text)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}

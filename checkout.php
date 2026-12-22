@@ -94,7 +94,8 @@ if (isset($_SESSION['placed_order'])) {
     <h2>✅ Order Placed!</h2>
     <p>Thank you! Your order ID is <b id="order-id"></b>.</p>
     <p class="subtitle">We will contact you on your phone soon.</p>
-    <a href="index.php" class="btn">Order Again</a>
+    <a href="track-order.php" class="btn">Track Your Order</a>
+    <a href="index.php" class="btn btn-outline">Order Again</a>
   </div>
 
   </div>
